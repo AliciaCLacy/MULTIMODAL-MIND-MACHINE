@@ -1,8 +1,8 @@
 # MULTIMODAL-MIND-MACHINE
 A unified cognitive - ai- robotics framework
-Author Alicia C. Lacy
+Alicia C. Lacy
 Authorship February 6, 2026
-Copyright Page (C) Alicia C Lacy All Rights reserved 
+License Exclusive Non Exclusive belong to Alicia C Lacy. 
 No part of this publication may be reproduced,transmitted in any
 form or by any means — electronic, mechanical, photocopying, recording, or otherwise — without
 prior written permission from the author.
@@ -125,3 +125,4 @@ plan and organize
 teach and explain
 assist in care environments
 support enterprise workflows
+License Exclusive Non Exclusive belong to Alicia C Lacy. 
